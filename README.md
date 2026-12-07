@@ -239,13 +239,13 @@ Mainframe applications (COBOL, JCL, DB2) in agile sprints across enterprise bank
 <!--AUTO:START-->
 | Repo | What changed | Language | Last push |
 |---|---|---|---|
-| [`resume-tailor-public`](https://github.com/axon011/resume-tailor-public) | LLM resume tailoring with three gates that refuse to compile unbacked c… | Python | 3d ago |
-| [`genai-study-assistant`](https://github.com/axon011/genai-study-assistant) | AI-powered study assistant: upload PDFs → get streamed GPT-4o summaries | Python | 4d ago |
-| [`multi-agent-pipeline`](https://github.com/axon011/multi-agent-pipeline) | Multi-agent research and report generation system using LangGraph state… | Python | 4d ago |
-| [`llm-fine-tuning`](https://github.com/axon011/llm-fine-tuning) | QLoRA fine-tuned Qwen2-0.5B for structured JD extraction — trained on 3… | Python | 4d ago |
-| [`job-search-toolkit`](https://github.com/axon011/job-search-toolkit) | Automate a job search: scan boards + Telegram, filter roles, and gate J… | Python | 4d ago |
+| [`multi-agent-pipeline`](https://github.com/axon011/multi-agent-pipeline) | Multi-agent research and report generation system using LangGraph state… | Python | yesterday |
+| [`resume-tailor-public`](https://github.com/axon011/resume-tailor-public) | LLM resume tailoring with three gates that refuse to compile unbacked c… | Python | 10d ago |
+| [`genai-study-assistant`](https://github.com/axon011/genai-study-assistant) | AI-powered study assistant: upload PDFs → get streamed GPT-4o summaries | Python | 11d ago |
+| [`llm-fine-tuning`](https://github.com/axon011/llm-fine-tuning) | QLoRA fine-tuned Qwen2-0.5B for structured JD extraction — trained on 3… | Python | 11d ago |
+| [`job-search-toolkit`](https://github.com/axon011/job-search-toolkit) | Automate a job search: scan boards + Telegram, filter roles, and gate J… | Python | 11d ago |
 
-<sub>Refreshed automatically · 30 Nov 2026</sub>
+<sub>Refreshed automatically · 07 Dec 2026</sub>
 <!--AUTO:END-->
 
 ---
