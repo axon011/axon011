@@ -266,9 +266,9 @@ Mainframe applications (COBOL, JCL, DB2) in agile sprints across enterprise bank
 |---|---|---|---|
 | [`german-tutor`](https://github.com/axon011/german-tutor) | — | TypeScript | today |
 | [`multi-agent-pipeline`](https://github.com/axon011/multi-agent-pipeline) | Multi-agent research and report generation system using LangGraph state… | Python | today |
-| [`GraphRag`](https://github.com/axon011/GraphRag) | GraphRAG Resume Matcher An AI-powered talent acquisition system that us… | Python | today |
 | [`graphrag-studio`](https://github.com/axon011/graphrag-studio) | Full-stack GraphRAG app: upload docs, watch a knowledge graph build, ch… | TypeScript | today |
 | [`job-matcher`](https://github.com/axon011/job-matcher) | Hybrid job title matcher using BM25 + TF-IDF + multilingual embeddings… | Python | today |
+| [`resume-tailor-public`](https://github.com/axon011/resume-tailor-public) | LLM resume tailoring with three gates that refuse to compile unbacked c… | Python | today |
 
 <sub>Refreshed automatically · 10 Dec 2026</sub>
 <!--AUTO:END-->
