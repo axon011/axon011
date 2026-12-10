@@ -22,7 +22,7 @@ SHOW = 5
 # Repos that are scaffolding rather than portfolio work, or that should not be advertised.
 # Archived repos are already dropped below (`not r["archived"]`), so archiving a repo
 # removes it from the table on the next run; genai-study-assistant and GraphRag (both flagged for archiving) are listed here so they
-# stays out even before it is archived.
+# stay out even before they are archived.
 SKIP = {USER, f"{USER}.github.io", "skills-introduction-to-github", "genai-study-assistant", "GraphRag"}
 
 
