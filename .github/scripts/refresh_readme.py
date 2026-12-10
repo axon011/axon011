@@ -19,8 +19,11 @@ README = "README.md"
 START, END = "<!--AUTO:START-->", "<!--AUTO:END-->"
 SHOW = 5
 
-# Repos that are scaffolding rather than portfolio work.
-SKIP = {USER, f"{USER}.github.io", "skills-introduction-to-github"}
+# Repos that are scaffolding rather than portfolio work, or that should not be advertised.
+# Archived repos are already dropped below (`not r["archived"]`), so archiving a repo
+# removes it from the table on the next run; genai-study-assistant is listed here so it
+# stays out even before it is archived.
+SKIP = {USER, f"{USER}.github.io", "skills-introduction-to-github", "genai-study-assistant"}
 
 
 def api(path):

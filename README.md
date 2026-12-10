@@ -1,18 +1,18 @@
 <h1 align="center">Aravind Pradeep</h1>
 
 <p align="center">
-  <b>AI Engineer</b> — retrieval systems, agent pipelines, and the evaluation harnesses that keep them honest.
+  <b>AI Engineer</b>: retrieval systems, agent pipelines, and the evaluation harnesses that keep them honest.
 </p>
 
 <p align="center">
   <a href="https://aravindpradee.me"><img src="https://img.shields.io/badge/Portfolio-aravindpradee.me-1A568E?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/aravind-pradeepmadathinal"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:aravindpradeep001@gmail.com"><img src="https://img.shields.io/badge/Email-aravindpradeep001@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://aravindpradee.me/#contact"><img src="https://img.shields.io/badge/Contact-aravindpradee.me-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Based_in-Cottbus,_Germany-informational?style=flat-square" />
-  <img src="https://img.shields.io/badge/Open_to-AI%20%2F%20ML%20Engineer%20roles-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/Available-full--time_from_Feb_2027-success?style=flat-square" />
   <img src="https://img.shields.io/badge/Languages-EN%20C1%20·%20DE%20B1-lightgrey?style=flat-square" />
 </p>
 
@@ -20,18 +20,18 @@
 
 ## Currently
 
-| Building | Finishing | Looking for |
+| Now | Finishing | Looking for |
 |---|---|---|
-| GraphRAG pipelines and multi-agent systems, with the eval and observability layers underneath. | M.Sc. AI at BTU Cottbus-Senftenberg. Thesis: *Content-Aware ViT Optimization on Edge Devices*. | AI Engineer / ML Engineer roles in Germany or remote EU. Happy to relocate. |
+| Technical Lead & AI Engineer at a pre-seed startup (since June 2026). Side work: RAG, agents and the eval and observability layers underneath. | M.Sc. AI at BTU Cottbus-Senftenberg (expected Feb 2027). Thesis: *Content-Aware ViT Optimization on Edge Devices*. | AI / ML / LLM Engineer roles across Germany. **Available full-time from February 2027. Open to relocate.** |
 
 ---
 
 ## Publications
 
 **[Fusion: A Framework for Unified Sequential Token Adaptation in Vision Transformers](https://arxiv.org/abs/2607.02612)**
-Aravind Pradeep, Samira Nazari, Mahdi Taheri, Christian Herglotz · Accepted at DSD 2026 · arXiv:2607.02612 [cs.CV] · July 2026
+Aravind Pradeep, Samira Nazari, Mahdi Taheri, Christian Herglotz · Presented at Euromicro DSD 2026 · arXiv:2607.02612 [cs.CV] · July 2026
 
-Staged token merging, early exit and pruning for adaptive ViT inference: 48% less inference energy and up to 4× lower calibration error on ImageNet-1k with DeiT-S. · [Talk](https://www.youtube.com/watch?v=fZLU2UiiV9k)
+Staged token merging, early exit and pruning for adaptive ViT inference. On ImageNet-1k with DeiT-S the balanced setting loses 0.09 pp top-1 for 31.8% fewer FLOPs; the power-save setting gives an estimated 48% less inference energy (an analytical estimate from the FLOPs profile). Code: [`fusion-vit`](https://github.com/axon011/fusion-vit). · [Talk](https://www.youtube.com/watch?v=fZLU2UiiV9k)
 
 ---
 
@@ -53,26 +53,26 @@ flowchart LR
 | Layer | Repos |
 |---|---|
 | Retrieval | [`rag-eval-system`](https://github.com/axon011/rag-eval-system) · [`graphrag-agent`](https://github.com/axon011/graphrag-agent) · [`graphrag-studio`](https://github.com/axon011/graphrag-studio) |
-| Agents | [`multi-agent-pipeline`](https://github.com/axon011/multi-agent-pipeline) · `resume-tailor` (private) |
-| Training | [`llm-fine-tuning`](https://github.com/axon011/llm-fine-tuning) · [`Multilingual-News-NLP-Pipeline`](https://github.com/axon011/Multilingual-News-NLP-Pipeline) |
-| Ops | [`llmops-dashboard`](https://github.com/axon011/llmops-dashboard) |
-| Optimization | [`windfarm-planner`](https://github.com/axon011/windfarm-planner) |
+| Agents | [`multi-agent-pipeline`](https://github.com/axon011/multi-agent-pipeline) · [`resume-tailor-public`](https://github.com/axon011/resume-tailor-public) |
+| Training and research | [`llm-fine-tuning`](https://github.com/axon011/llm-fine-tuning) · [`Multilingual-News-NLP-Pipeline`](https://github.com/axon011/Multilingual-News-NLP-Pipeline) · [`fusion-vit`](https://github.com/axon011/fusion-vit) |
+| Ops | [`llm-gateway`](https://github.com/axon011/llm-gateway) · [`llmops-dashboard`](https://github.com/axon011/llmops-dashboard) |
+| Optimization | [`windfarm-planner`](https://github.com/axon011/windfarm-planner) (case study) |
 | Live apps | [`german-tutor`](https://github.com/axon011/german-tutor) → [tutor.aravindpradee.me](https://tutor.aravindpradee.me) |
 
 ---
 
 ## Selected projects
 
-<sub>Ten repos, one line each — open the ones you care about.</sub>
+<sub>Twelve repos, one entry each. Every number is from a committed run or result file in that repo, with its sample size; open the repo for the limits.</sub>
 
 <details>
-<summary><b>windfarm-planner</b> · <i>featured</i> — weather-aware scheduler for a 12-turbine build: 48 campaigns × 20 years of hourly wind, priced as risk</summary>
+<summary><b>windfarm-planner</b> · <i>case study</i>: weather-aware scheduler for a 12-turbine build, 48 campaigns priced against 19 years of synthetic hourly wind</summary>
 
 <br/>
 
 `Python` · `NumPy` · `pandas` · `Pydantic` · `FastAPI` · `Optimization`
 
-Crane lifts can't be paused, have wind limits, and must fit working hours. Scoring 48 candidate campaigns against 20 years of hourly wind data turns weather delay into a priced risk instead of a guess: **€5.59M → €3.56M expected cost, 189 → 64 days**, holding across 19 of 19 weather-years. The scheduling maths stays deterministic; the LLM handles only the human edges.
+Crane lifts can't be paused, have wind limits, and must fit working hours. Scoring 48 candidate campaigns against a synthetic wind series turns weather delay into a priced risk: **€5.59M → €3.56M expected cost, 189 → 64 days** across 19 weather-years. The plan is chosen and scored on the same 19 years, so this is in-sample, not held out. The scheduling maths stays deterministic; the LLM handles only the human edges.
 
 </details>
 
@@ -83,7 +83,7 @@ Crane lifts can't be paused, have wind limits, and must fit working hours. Scori
 
 `Python` · `networkx` · `Docker`
 
-Builds a typed, deduplicated knowledge graph from a corpus via LLM entity/relation extraction, then answers with **k-hop subgraph retrieval** — following explicit relationships rather than chunk-embedding similarity alone. Handles the multi-document, relationship-spanning questions flat RAG misses. LLM backend is pluggable across Claude, Codex and Gemini CLI providers, with a test suite over graph construction and retrieval.
+Builds a typed, deduplicated knowledge graph from a corpus via LLM entity/relation extraction, then answers with **k-hop subgraph retrieval** — following explicit relationships rather than chunk-embedding similarity alone. Aimed at multi-document, relationship-spanning questions. **The multi-hop gain over flat RAG has not been measured yet** (its README says so). LLM backend is pluggable across Claude, Codex and Gemini CLI providers, with tests over graph construction and retrieval.
 
 </details>
 
@@ -94,18 +94,18 @@ Builds a typed, deduplicated knowledge graph from a corpus via LLM entity/relati
 
 `Next.js` · `TypeScript` · `React` · `FastAPI`
 
-Upload documents and watch the knowledge graph build **incrementally in the UI** as they're processed, then chat over it with k-hop retrieval and answers cited back to source. Interactive force-graph visualization over a FastAPI backend wrapping the `graphrag-agent` package. Build progress streams to the front end — users see entities and relationships appear instead of waiting on a black-box batch job.
+Upload documents, build the knowledge graph, view it as an interactive force graph, and ask questions with k-hop retrieval and cited answers. A Next.js front end over a FastAPI backend wrapping the `graphrag-agent` package. Early stage: parts of its README (agent crew, MCP tools, persistence) describe plans that are not in the code yet.
 
 </details>
 
 <details>
-<summary><b>rag-eval-system</b> — hybrid BM25 + dense + RRF retrieval with a RAGAs/MLflow regression harness</summary>
+<summary><b>rag-eval-system</b>: hybrid BM25 + dense + RRF retrieval with an eval set that scores every run</summary>
 
 <br/>
 
 `Qdrant` · `RAGAs` · `MLflow` · `BM25` · `FastAPI`
 
-Dense embeddings + BM25 + Reciprocal Rank Fusion over a 50-topic corpus, reaching **0.94 hit@5 and 0.96 citation presence** on a 50-question evaluation set. RAGAs measures faithfulness, relevance and context recall; prompt and retrieval experiments are tracked in MLflow with **regression alerts when retrieval quality drops below baseline**. Async embedding pre-computation and semantic caching keep eval runs fast enough to actually iterate on.
+Dense embeddings + BM25 + Reciprocal Rank Fusion, scored on a 50-question set: **0.94 hit@5 (47 of 50) and 0.96 citation presence**, median 4.2 s per answer (p95 8.9 s, llama3.2:3b on a local machine). The corpus is built from the test set's own passages, so this is an easy test, not a general retrieval score. RAGAs and MLflow are wired in, but **no RAGAs run is committed**, the regression check is a script you run by hand, and the cache is an exact-match key, not a semantic one.
 
 </details>
 
@@ -116,7 +116,7 @@ Dense embeddings + BM25 + Reciprocal Rank Fusion over a 50-topic corpus, reachin
 
 `LangGraph` · `CrewAI` · `FastAPI` · `Docker`
 
-A four-role pipeline built on LangGraph state machines with strict role boundaries. Inter-agent contracts are enforced by **Pydantic schema validation**, so every stage hands validated JSON downstream — handling multi-step reasoning a single LLM call can't. Produces 2,000+ word research reports with verifiable source citations. Async FastAPI, Docker, GitHub Actions CI/CD.
+A four-role pipeline (Planner, Researcher, Writer, Critic) on LangGraph, with a CrewAI engine as an alternative. A router picks sources per question (arXiv, Wikipedia, GitHub, web search). On 8 held-out topics it found useful sources for **85% of 40 questions at 1.93 searches per question** (one run, judged by the same model family). The Critic checks every sentence against its cited source passage and repairs failures in up to 2 rounds. A research brief went from 240 s to 44 s median and from $0.63 to $0.17 per run (API-equivalent prices; partly because it now plans 3 questions instead of 5); tests grew from 66 to 174. Reports are about 450 words. Async FastAPI, Docker, GitHub Actions. **Not deployed yet**: the Cloud Run setup is code only.
 
 </details>
 
@@ -127,7 +127,7 @@ A four-role pipeline built on LangGraph state machines with strict role boundari
 
 `QLoRA` · `PEFT` · `Qwen2-0.5B` · `PyTorch`
 
-Fine-tuned Qwen2-0.5B (4-bit NF4, LoRA rank 16 / alpha 32 on attention projections) to extract structured JSON from job descriptions. **100% JSON validity and 70%+ entity-field accuracy** on a held-out set, trained in under 4 minutes on a 4 GB GPU. 2.16M adapter parameters — 0.44% of 496M total. Per-field evaluation exposed exactly where list-field F1 needed more data. Packaged as a reproducible pipeline: data prep → 4-bit training → JSON-schema validation of every output.
+Fine-tuned Qwen2-0.5B (4-bit NF4, LoRA rank 16 / alpha 32 on attention projections) to extract structured JSON from job descriptions. On a **10-example test set** it returned valid JSON 10 of 10 times (base model: 3 of 10), and matched 70% or more on 4 of 7 text fields (mean 0.61; skills and salary are weak). Half credit for substring matches. 28 training examples, about 4 minutes on a 4 GB GPU. The adapter is not published and the notebooks have not been run; treat it as a small experiment.
 
 </details>
 
@@ -138,7 +138,7 @@ Fine-tuned Qwen2-0.5B (4-bit NF4, LoRA rank 16 / alpha 32 on attention projectio
 
 `FastAPI` · `React` · `PostgreSQL` · `Docker`
 
-Every API call is traced to **your own PostgreSQL** with latency, token counts and per-model cost (GPT-4o, Claude, Gemini, DeepSeek) — plus a session explorer with prompt/response previews and a React + Recharts front end for token analytics and cost breakdowns. Multi-stage Docker build, GitHub Actions CI, 12 tests covering pricing, data parsing and API routes.
+Stores latency, token counts and per-model cost in **your own PostgreSQL**, with a session explorer and a React + Recharts front end. Calls are recorded for its own `/chat` route (one provider); other vendors are price-table entries, and demo data is seeded. Multi-stage Docker build, 12 tests (pricing, routes, health checks). Known issue: model-name matching can price a mini model as the full one.
 
 </details>
 
@@ -149,18 +149,40 @@ Every API call is traced to **your own PostgreSQL** with latency, token counts a
 
 `Whisper` · `Transformers` · `NER` · `FastAPI`
 
-Whisper ASR, cross-lingual NER, fine-tuned event classification, translation and summarization in one pipeline. **+13% F1 and 8.4× faster inference** — engineered to fit a single 4 GB GPU.
+Whisper ASR, NER on German text, fine-tuned event classification, translation and summarization in one pipeline that fits a single 4 GB GPU. NER scored **13 F1 points above a naive translate-first baseline** on 200 sentences; the speech check is 15 synthesised clips, not real recordings. Numbers are single local runs.
 
 </details>
 
 <details>
-<summary><b>resume-tailor</b> — CLI that tailors résumé + cover letter and self-checks before the PDF</summary>
+<summary><b>llm-gateway</b>: async FastAPI proxy that traces and prices every LLM call</summary>
+
+<br/>
+
+`FastAPI` · `Langfuse` · `SQLite` · `Docker`
+
+One Langfuse trace per call using the provider's own token counts, cost priced from a dated per-model list into a SQLite usage ledger (a model with no price gets `null`, never a guess). Groq and Gemini providers, SSE streaming, bearer auth, size limits. 21 tests, no network. One recorded call cost $0.00005 on list prices (free tier in practice). Guardrails, prompt A/B tests and an LLM judge are roadmap only, and no public app calls it yet.
+
+</details>
+
+<details>
+<summary><b>fusion-vit</b>: code and checkpoint for the FUSION paper (merge, exit and prune in one fixed order)</summary>
+
+<br/>
+
+`PyTorch` · `timm` · `DeiT-S`
+
+The three merge routers cost 1,155 parameters; the two exit heads add about 2.13M. A committed notebook run on 3,520 ImageNet validation images shows 80.45 → 80.37 top-1 (−0.09 pp, about 3 images, within noise) at 32.4% FLOPs saved. The power-save and full 50k-image figures are the paper's, not regenerated here.
+
+</details>
+
+<details>
+<summary><b>resume-tailor-public</b>: CLI that tailors résumé + cover letter and self-checks before the PDF</summary>
 
 <br/>
 
 `Python` · `LLM agents` · `LaTeX` · `CLI`
 
-A multi-stage LLM pipeline that rewrites a résumé and cover letter against a specific job description, then audits its own output. ATS and regression checks run **before LaTeX compiles**, so a fabricated metric or a broken claim fails the build instead of reaching a recruiter. Dogfooded daily against my own search; personal data stays gitignored.
+A multi-stage LLM pipeline that rewrites a résumé and cover letter against a specific job description, then audits its own output with claim-backing, banned-claim and omission checks **before LaTeX compiles**. 172 tests. The repo is public; your own profile data lives in one gitignored folder. The claim check is a fixed term list, so it catches less than a full audit would.
 
 </details>
 
@@ -171,7 +193,7 @@ A multi-stage LLM pipeline that rewrites a résumé and cover letter against a s
 
 `Next.js` · `TypeScript` · `SSE streaming` · `Zod` · `Tailwind`
 
-Every error made in live conversation is logged and turned into drills. Two agents per turn: the tutor's reply **streams immediately** while a parallel corrector annotates exact error spans (Zod-validated JSON). 32 guided CEFR lessons (A1→B2) plus a 40-rule grammar reference, and the "practice today" recommender is a decay-weighted formula — explainable, free, and testable — not an LLM. All model calls go through one provider seam, so swapping backends is one env var.
+Every error made in live conversation is logged and turned into drills. Two agents per turn: the tutor's reply **streams immediately** while a parallel corrector annotates exact error spans (Zod-validated JSON). 44 guided CEFR lessons (A1→B2) plus a 40-rule grammar reference, and the "practice today" recommender is a decay-weighted formula, not an LLM. Model calls go through one provider seam (Groq in the deployment, Gemini kept as a fallback). The LLM routes have no rate limit yet.
 
 </details>
 
@@ -181,19 +203,22 @@ Every error made in live conversation is logged and turned into drills. Two agen
 
 | | |
 |---|---|
-| **€5.59M → €3.56M** | expected build cost on the wind-farm planner, 189 → 64 days |
-| **0.94 / 0.96** | hit@5 and citation presence on the RAG evaluation harness |
-| **+13% F1 · 8.4×** | accuracy gain and inference speedup on the multilingual pipeline |
-| **100%** | JSON validity from a fine-tune trained on 0.44% of the model's parameters |
-| **48h → daily** | campaign reporting lag I removed at Perinet |
+| **47 / 50** | RAG test questions where the right source is in the top 5 (an easy test set) |
+| **13 F1 points** | NER gain over a naive translate-first baseline, 200 sentences |
+| **10 / 10** | valid JSON from the fine-tuned extractor on a 10-example test set |
+| **31.8%** | fewer FLOPs for 0.09 pp top-1 (DeiT-S, ImageNet-1k, paper) |
+| **€5.59M → €3.56M** | wind-farm case study, 19 synthetic weather-years, in-sample |
 | **4 GB** | the GPU most of the above had to fit on |
 
 ---
 
 ## Experience
 
-**AI Engineer (Working Student)** · Perinet GmbH · Cottbus · *Jul 2024 – May 2026*
-Python and Go backend services wiring LLM workflows to live MQTT sensor streams, exposed as versioned async FastAPI endpoints; Docker/Kubernetes with GitHub Actions CI/CD. Led containerization for the AI Container umbrella project (PeriChat, MessageSense, PeriXplore) and owned the **model-benchmarking workstream** — retrieval speed, generation quality and trade-offs across model variants. Built a CEO-sponsored marketing-analytics pipeline pulling LinkedIn and GA4 data through MQTT into a dashboard, cutting reporting lag from ~48 hours to a daily refresh.
+**Technical Lead & AI Engineer** · pre-seed startup (circular fashion marketplace), Germany · *Jun 2026 – now*
+Technical side of a peer-to-peer second-hand fashion marketplace: system design, AI vendor selection and cost planning, task planning for the team. Designed the AI trust pipeline (append-only signals record per listing, versioned rules engine, seller-risk scorecard, human review queue).
+
+**AI Engineer** · Perinet GmbH · Cottbus · *Jul 2024 – May 2026*
+Python and Go services linking LLM workflows to real-time MQTT streams, with FastAPI, Docker/Kubernetes and CI/CD. Led containerization of the AI platform and owned RAG evaluation and model benchmarking (retrieval speed vs generation quality across variants).
 
 **Software Engineer Trainee** · Cognizant · India · *Oct 2021 – May 2022*
 Mainframe applications (COBOL, JCL, DB2) in agile sprints across enterprise banking systems.
@@ -217,19 +242,19 @@ Mainframe applications (COBOL, JCL, DB2) in agile sprints across enterprise bank
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
-**Agents & retrieval** — LangGraph · LangChain · CrewAI · RAG · GraphRAG · MCP · structured outputs (Pydantic) · tool use / function calling
+**Agents & retrieval**: LangGraph · LangChain · CrewAI · RAG · GraphRAG · structured outputs (Pydantic) · tool use / function calling
 
-**Evaluation & LLMOps** — RAGAs · MLflow · Langfuse · LLM-as-Judge · A/B prompt evaluation · regression detection · guardrails
+**Evaluation & LLMOps**: RAGAs · MLflow · Langfuse · LLM-as-Judge
 
-**ML & NLP** — PyTorch · Hugging Face Transformers · QLoRA / PEFT · embeddings · NER · computer vision · explainable ML
+**ML & NLP**: PyTorch · Hugging Face Transformers · QLoRA / PEFT · embeddings · NER · computer vision · explainable ML
 
-**Data & infra** — Qdrant · ChromaDB · OpenSearch · PostgreSQL · REST / gRPC · MQTT · Azure · AWS (S3, Bedrock, EC2)
+**Data & infra**: Qdrant · ChromaDB · PostgreSQL · REST / gRPC · MQTT
 
 ---
 
 ## Research
 
-**M.Sc. Artificial Intelligence (Research Profile)** — BTU Cottbus-Senftenberg, thesis phase
+**M.Sc. Artificial Intelligence** · BTU Cottbus-Senftenberg, thesis phase
 *Content-Aware ViT Optimization on Edge Devices* — pruning, quantization and benchmarking to reduce Vision Transformer compute without giving up accuracy. Focus areas: machine learning, computer vision, explainable ML, data mining. First-author paper out of this line of work: [Fusion (arXiv:2607.02612)](https://arxiv.org/abs/2607.02612).
 
 ---
@@ -239,22 +264,18 @@ Mainframe applications (COBOL, JCL, DB2) in agile sprints across enterprise bank
 <!--AUTO:START-->
 | Repo | What changed | Language | Last push |
 |---|---|---|---|
-| [`multi-agent-pipeline`](https://github.com/axon011/multi-agent-pipeline) | Multi-agent research and report generation system using LangGraph state… | Python | yesterday |
-| [`resume-tailor-public`](https://github.com/axon011/resume-tailor-public) | LLM resume tailoring with three gates that refuse to compile unbacked c… | Python | 10d ago |
-| [`genai-study-assistant`](https://github.com/axon011/genai-study-assistant) | AI-powered study assistant: upload PDFs → get streamed GPT-4o summaries | Python | 11d ago |
-| [`llm-fine-tuning`](https://github.com/axon011/llm-fine-tuning) | QLoRA fine-tuned Qwen2-0.5B for structured JD extraction — trained on 3… | Python | 11d ago |
-| [`job-search-toolkit`](https://github.com/axon011/job-search-toolkit) | Automate a job search: scan boards + Telegram, filter roles, and gate J… | Python | 11d ago |
+| [`german-tutor`](https://github.com/axon011/german-tutor) | — | TypeScript | today |
+| [`multi-agent-pipeline`](https://github.com/axon011/multi-agent-pipeline) | Multi-agent research and report generation system using LangGraph state… | Python | today |
+| [`GraphRag`](https://github.com/axon011/GraphRag) | GraphRAG Resume Matcher An AI-powered talent acquisition system that us… | Python | today |
+| [`graphrag-studio`](https://github.com/axon011/graphrag-studio) | Full-stack GraphRAG app: upload docs, watch a knowledge graph build, ch… | TypeScript | today |
+| [`job-matcher`](https://github.com/axon011/job-matcher) | Hybrid job title matcher using BM25 + TF-IDF + multilingual embeddings… | Python | today |
 
-<sub>Refreshed automatically · 07 Dec 2026</sub>
+<sub>Refreshed automatically · 10 Dec 2026</sub>
 <!--AUTO:END-->
 
 ---
 
 ## Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=axon011&theme=tokyo-night&hide_border=true&area=true" width="92%" />
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/axon011/axon011/output/snake-dark.svg" />
@@ -265,8 +286,8 @@ Mainframe applications (COBOL, JCL, DB2) in agile sprints across enterprise bank
 ---
 
 <p align="center">
-  <b>Open to AI Engineer & ML Engineer roles — Germany or remote EU.</b><br/>
-  <a href="mailto:aravindpradeep001@gmail.com">aravindpradeep001@gmail.com</a> ·
+  <b>Available full-time from February 2027. Open to AI / ML / LLM Engineer roles across Germany and to relocation.</b><br/>
+  <a href="https://aravindpradee.me/#contact">Contact</a> ·
   <a href="https://aravindpradee.me">aravindpradee.me</a> ·
   <a href="https://linkedin.com/in/aravind-pradeepmadathinal">LinkedIn</a>
 </p>
