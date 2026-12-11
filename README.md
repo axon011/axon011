@@ -99,13 +99,13 @@ Upload documents, build the knowledge graph, view it as an interactive force gra
 </details>
 
 <details>
-<summary><b>rag-eval-system</b>: hybrid BM25 + dense + RRF retrieval with an eval set that scores every run</summary>
+<summary><b>rag-eval-system</b>: hybrid BM25 + dense + RRF retrieval, measured on a public benchmark</summary>
 
 <br/>
 
 `Qdrant` · `RAGAs` · `MLflow` · `BM25` · `FastAPI`
 
-Dense embeddings + BM25 + Reciprocal Rank Fusion, scored on a 50-question set: **0.94 hit@5 (47 of 50) and 0.96 citation presence**, median 4.2 s per answer (p95 8.9 s, llama3.2:3b on a local machine). The corpus is built from the test set's own passages, so this is an easy test, not a general retrieval score. RAGAs and MLflow are wired in, but **no RAGAs run is committed**, the regression check is a script you run by hand, and the cache is an exact-match key, not a semantic one.
+Dense embeddings + BM25 + Reciprocal Rank Fusion, scored on BEIR SciFact (5,183 abstracts, 300 queries, one run): **nDCG@10 0.690** [0.647, 0.729] for hybrid, against 0.652 for BM25 and 0.645 for dense. Query rewrite by a 3B model lowers it to 0.627, so rewrite is off by default. On 50 claims, verdict accuracy is 0.76 with no judge and faithfulness is 0.85 from one judge (Claude Sonnet), using a small local generator (llama3.2:3b). A CI check fails if BM25 or hybrid drops by more than 0.01. One dataset, scored on whole abstracts; latency was not remeasured, and the cache is an exact-match key, not a semantic one.
 
 </details>
 
@@ -203,7 +203,7 @@ Every error made in live conversation is logged and turned into drills. Two agen
 
 | | |
 |---|---|
-| **47 / 50** | RAG test questions where the right source is in the top 5 (an easy test set) |
+| **0.690** | RAG search score (nDCG@10) on the public SciFact benchmark, 300 queries, one run (BM25 alone 0.652) |
 | **13 F1 points** | NER gain over a naive translate-first baseline, 200 sentences |
 | **10 / 10** | valid JSON from the fine-tuned extractor on a 10-example test set |
 | **31.8%** | fewer FLOPs for 0.09 pp top-1 (DeiT-S, ImageNet-1k, paper) |
