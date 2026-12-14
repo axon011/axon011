@@ -264,13 +264,13 @@ Mainframe applications (COBOL, JCL, DB2) in agile sprints across enterprise bank
 <!--AUTO:START-->
 | Repo | What changed | Language | Last push |
 |---|---|---|---|
-| [`german-tutor`](https://github.com/axon011/german-tutor) | — | TypeScript | today |
-| [`multi-agent-pipeline`](https://github.com/axon011/multi-agent-pipeline) | Multi-agent research and report generation system using LangGraph state… | Python | today |
-| [`graphrag-studio`](https://github.com/axon011/graphrag-studio) | Full-stack GraphRAG app: upload docs, watch a knowledge graph build, ch… | TypeScript | today |
-| [`job-matcher`](https://github.com/axon011/job-matcher) | Hybrid job title matcher using BM25 + TF-IDF + multilingual embeddings… | Python | today |
-| [`resume-tailor-public`](https://github.com/axon011/resume-tailor-public) | LLM resume tailoring with three gates that refuse to compile unbacked c… | Python | today |
+| [`job-search-toolkit`](https://github.com/axon011/job-search-toolkit) | Automate a job search: scan boards + Telegram, filter roles, and gate J… | Python | yesterday |
+| [`llm-fine-tuning`](https://github.com/axon011/llm-fine-tuning) | QLoRA fine-tune of Qwen2-0.5B for structured job-description extraction… | Python | yesterday |
+| [`windfarm-planner`](https://github.com/axon011/windfarm-planner) | Weather-constrained scheduler for a 12-turbine wind-farm build: determi… | Python | 3d ago |
+| [`Multilingual-News-NLP-Pipeline`](https://github.com/axon011/Multilingual-News-NLP-Pipeline) | Whisper speech-to-text, German NER, event classification and summarizat… | Python | 3d ago |
+| [`fusion-vit`](https://github.com/axon011/fusion-vit) | FUSION: adaptive token processing for Vision Transformers - model weigh… | Jupyter Notebook | 3d ago |
 
-<sub>Refreshed automatically · 10 Dec 2026</sub>
+<sub>Refreshed automatically · 14 Dec 2026</sub>
 <!--AUTO:END-->
 
 ---
