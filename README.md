@@ -264,13 +264,13 @@ Mainframe applications (COBOL, JCL, DB2) in agile sprints across enterprise bank
 <!--AUTO:START-->
 | Repo | What changed | Language | Last push |
 |---|---|---|---|
-| [`job-search-toolkit`](https://github.com/axon011/job-search-toolkit) | Automate a job search: scan boards + Telegram, filter roles, and gate J… | Python | yesterday |
-| [`llm-fine-tuning`](https://github.com/axon011/llm-fine-tuning) | QLoRA fine-tune of Qwen2-0.5B for structured job-description extraction… | Python | yesterday |
-| [`windfarm-planner`](https://github.com/axon011/windfarm-planner) | Weather-constrained scheduler for a 12-turbine wind-farm build: determi… | Python | 3d ago |
-| [`Multilingual-News-NLP-Pipeline`](https://github.com/axon011/Multilingual-News-NLP-Pipeline) | Whisper speech-to-text, German NER, event classification and summarizat… | Python | 3d ago |
-| [`fusion-vit`](https://github.com/axon011/fusion-vit) | FUSION: adaptive token processing for Vision Transformers - model weigh… | Jupyter Notebook | 3d ago |
+| [`multi-agent-pipeline`](https://github.com/axon011/multi-agent-pipeline) | Multi-agent research and report generation system using LangGraph state… | Python | 3d ago |
+| [`job-search-toolkit`](https://github.com/axon011/job-search-toolkit) | Automate a job search: scan boards + Telegram, filter roles, and gate J… | Python | 8d ago |
+| [`llm-fine-tuning`](https://github.com/axon011/llm-fine-tuning) | QLoRA fine-tune of Qwen2-0.5B for structured job-description extraction… | Python | 8d ago |
+| [`windfarm-planner`](https://github.com/axon011/windfarm-planner) | Weather-constrained scheduler for a 12-turbine wind-farm build: determi… | Python | 9d ago |
+| [`Multilingual-News-NLP-Pipeline`](https://github.com/axon011/Multilingual-News-NLP-Pipeline) | Whisper speech-to-text, German NER, event classification and summarizat… | Python | 9d ago |
 
-<sub>Refreshed automatically · 14 Dec 2026</sub>
+<sub>Refreshed automatically · 21 Dec 2026</sub>
 <!--AUTO:END-->
 
 ---
