@@ -12,7 +12,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Based_in-Cottbus,_Germany-informational?style=flat-square" />
-  <img src="https://img.shields.io/badge/Available-full--time_from_Feb_2027-success?style=flat-square" />
+  <img src="https://img.shields.io/badge/Available-full--time_from_Mar_2027-success?style=flat-square" />
   <img src="https://img.shields.io/badge/Languages-EN%20C1%20·%20DE%20B1-lightgrey?style=flat-square" />
 </p>
 
@@ -22,7 +22,7 @@
 
 | Now | Finishing | Looking for |
 |---|---|---|
-| Technical Lead & AI Engineer at a pre-seed startup (since June 2026). Side work: RAG, agents and the eval and observability layers underneath. | M.Sc. AI at BTU Cottbus-Senftenberg (expected Feb 2027). Thesis: *Content-Aware ViT Optimization on Edge Devices*. | AI / ML / LLM Engineer roles across Germany. **Available full-time from February 2027. Open to relocate.** |
+| Technical Lead & AI Engineer at a pre-seed startup (since June 2026). Side work: RAG, agents and the eval and observability layers underneath. | M.Sc. AI at BTU Cottbus-Senftenberg (expected Feb 2027). Thesis: *Fusion: Adaptive Token Processing for Efficient and Reliable Vision Transformers*. | AI / ML / LLM Engineer roles across Germany. **Available full-time from March 2027. Open to relocate.** |
 
 ---
 
@@ -255,7 +255,7 @@ Mainframe applications (COBOL, JCL, DB2) in agile sprints across enterprise bank
 ## Research
 
 **M.Sc. Artificial Intelligence** · BTU Cottbus-Senftenberg, thesis phase
-*Content-Aware ViT Optimization on Edge Devices* — pruning, quantization and benchmarking to reduce Vision Transformer compute without giving up accuracy. Focus areas: machine learning, computer vision, explainable ML, data mining. First-author paper out of this line of work: [Fusion (arXiv:2607.02612)](https://arxiv.org/abs/2607.02612).
+*Fusion: Adaptive Token Processing for Efficient and Reliable Vision Transformers*: staged token merging, early exit and pruning for Vision Transformers, plus fault injection, quantisation and adversarial tests. Focus areas: machine learning, computer vision, explainable ML, data mining. First-author paper out of this line of work: [Fusion (arXiv:2607.02612)](https://arxiv.org/abs/2607.02612).
 
 ---
 
@@ -286,7 +286,7 @@ Mainframe applications (COBOL, JCL, DB2) in agile sprints across enterprise bank
 ---
 
 <p align="center">
-  <b>Available full-time from February 2027. Open to AI / ML / LLM Engineer roles across Germany and to relocation.</b><br/>
+  <b>Available full-time from March 2027. Open to AI / ML / LLM Engineer roles across Germany and to relocation.</b><br/>
   <a href="https://aravindpradee.me/#contact">Contact</a> ·
   <a href="https://aravindpradee.me">aravindpradee.me</a> ·
   <a href="https://linkedin.com/in/aravind-pradeepmadathinal">LinkedIn</a>
