@@ -215,7 +215,7 @@ Every error made in live conversation is logged and turned into drills. Two agen
 ## Experience
 
 **Technical Lead & AI Engineer** · pre-seed startup (circular fashion marketplace), Germany · *Jun 2026 – now*
-Technical side of a peer-to-peer second-hand fashion marketplace: system design, AI vendor selection and cost planning, task planning for the team. Designed the AI trust pipeline (append-only signals record per listing, versioned rules engine, seller-risk scorecard, human review queue).
+I own the technical side of an early-stage startup in circular fashion: system design, AI vendor selection, cost planning, and planning tasks for the team.
 
 **AI Engineer** · Perinet GmbH · Cottbus · *Jul 2024 – May 2026*
 Python and Go services linking LLM workflows to real-time MQTT streams, with FastAPI, Docker/Kubernetes and CI/CD. Led containerization of the AI platform and owned RAG evaluation and model benchmarking (retrieval speed vs generation quality across variants).
